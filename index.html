@@ -136,6 +136,33 @@ footer{max-width:1080px;margin:0 auto;padding:16px 20px 40px;color:var(--tinta2)
 #btn-tema:hover{border-color:#b8b0a0}
 #btn-tema:active{transform:scale(.97)}
 #btn-tema svg{display:block}
+
+/* refinamento UX: alvos, foco, leitura (identidade intacta) */
+h1,h2{text-wrap:balance} p,li{text-wrap:pretty}
+:focus-visible{outline-width:3px}
+::placeholder{color:var(--tinta2);opacity:1}
+.btn{min-height:48px;justify-content:center}
+.btn:disabled{opacity:.55}
+input[type=text],select{min-height:48px;font-size:16px}
+textarea{font-size:16px}
+input[type=file]{min-height:44px;padding:8px 0;font-size:16px}
+#btn-tema{width:44px;height:44px}
+.meu,.doc-item{min-height:56px}
+.doc-item .chip{font-size:.72rem}
+.carimbo{font-size:.75rem}
+.doc-item .quando{font-size:.78rem}
+.meta{font-size:.82rem}
+pre.ia{font-size:.85rem}
+.leitura{max-width:68ch}
+.sub{max-width:62ch}
+@media(max-width:560px){
+  main{padding:20px 16px 4px}
+  .painel{padding:18px 16px}
+  .topo-in{padding:10px 16px}
+  .folha-exemplo{transform:none;padding:18px 16px 14px}
+  .linha-botoes .btn{flex:1 1 auto}
+  footer{padding-inline:16px}
+}
 </style>
 </head>
 <body>
@@ -144,7 +171,7 @@ footer{max-width:1080px;margin:0 auto;padding:16px 20px 40px;color:var(--tinta2)
   <span style="display:flex;gap:10px;align-items:center"><span class="codigo" id="top-code" hidden></span><button id="btn-tema" aria-label="Alternar tema claro e escuro" title="Alternar tema"></button></span>
 </div></header>
 <main>
-  <div id="aviso" role="status"></div>
+  <div id="aviso" role="status" aria-live="polite"></div>
 
   <section id="view-home">
     <div class="heroi">

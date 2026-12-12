@@ -1,6 +1,6 @@
 [PT-BR](README.pt-BR.md)
 
-# Docs do Agente
+# Agent Docs (Docs do Agente)
 
 **Live:** https://docs-agente.vercel.app
 

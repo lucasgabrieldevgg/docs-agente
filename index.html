@@ -291,6 +291,34 @@ html:not(.mo-play) .passos::before,html:not(.mo-play) .passo,html:not(.mo-play) 
   .ticker-trilho{animation:none!important}
   .caret{display:none}
 }
+
+/* ===== vida visível na primeira tela =====
+   Feedback do dono (2026-12-12): no celular a primeira tela parecia
+   parada — a folha flutuava 6px em 6s (invisível) e só depois de
+   2,6s. Agora a folha flutua de verdade desde o pouso, as linhas se
+   reescrevem em loop, o carimbo AO VIVO pulsa e um ponto vivo marca
+   o eyebrow. */
+.eyebrow::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;
+  background:var(--ocre);box-shadow:0 0 0 0 rgba(154,74,8,.5);
+  animation:docs-vivo 1.8s ease-out infinite}
+@keyframes docs-vivo{0%{box-shadow:0 0 0 0 rgba(154,74,8,.5);transform:scale(1)}
+  55%{transform:scale(1.3)}100%{box-shadow:0 0 0 15px rgba(154,74,8,0);transform:scale(1)}}
+.folha-exemplo{animation:folha-pousa .9s var(--ease) .35s both,folha-flutua 3s ease-in-out 1.25s infinite alternate}
+@keyframes folha-flutua{from{transform:translateY(0) rotate(1.2deg)}to{transform:translateY(-13px) rotate(-.4deg)}}
+.linha-doc{animation:escreve .7s var(--ease) both,linha-viva 4.8s ease-in-out infinite}
+.linha-doc:nth-of-type(2){animation-delay:.75s,1.9s}.linha-doc:nth-of-type(3){animation-delay:.95s,2.1s}
+.linha-doc:nth-of-type(4){animation-delay:1.15s,2.3s}.linha-doc:nth-of-type(5){animation-delay:1.35s,2.5s}
+.linha-doc:nth-of-type(6){animation-delay:1.55s,2.7s}
+@keyframes linha-viva{0%,55%,100%{opacity:1}72%{opacity:.22}}
+.carimbo{animation:carimba .45s cubic-bezier(.2,1.6,.4,1) 1.7s both,carimbo-vivo 2.6s ease-in-out 2.4s infinite}
+@keyframes carimbo-vivo{0%,100%{transform:rotate(-3deg) scale(1)}50%{transform:rotate(-1deg) scale(1.15)}}
+@media(max-width:560px){
+  .folha-exemplo{animation-name:folha-pousa-m,folha-flutua-m}
+  @keyframes folha-flutua-m{from{transform:translateY(2px) rotate(1deg)}to{transform:translateY(-17px) rotate(-.7deg)}}
+}
+@media(prefers-reduced-motion:reduce){
+  .eyebrow::before,.linha-doc,.carimbo{animation:none!important}
+}
 @keyframes mo-fade{from{opacity:0}to{opacity:1}}
 </style>
 <noscript><style>.topo,.eyebrow,.heroi h1 .palavra,.folha-exemplo,.linha-doc,.carimbo,.passo,.sobe{animation-play-state:running!important}</style></noscript>

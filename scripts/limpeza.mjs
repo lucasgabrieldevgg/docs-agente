@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /* Limpeza de espacos expirados do Docs do Agente (Firebase RTDB).
  * Roda via GitHub Action (cron diario). Precisa do secret FIREBASE_SERVICE_ACCOUNT.
- * Regra: apaga boxes/DCxxxxxx cuja ultima escrita (`criado`, renovada a cada
+ * Regra: apaga boxes/DCxxxxxxxx (e DCxxxxxx antigos) cuja ultima escrita (`criado`, renovada a cada
  * documento salvo) seja mais antiga que o prazo do espaco (`ttlHoras`, 72-168h).
  * So mexe em espacos do docs-agente (chave comeca com "DC") — caixas e salas intactas.
  */

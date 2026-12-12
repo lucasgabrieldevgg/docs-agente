@@ -10,7 +10,7 @@ Terceiro projeto da família [caixa-agente](https://github.com/lucasgabrieldevgg
 
 ## Como usar (3 passos, sem cadastro)
 
-1. **Crie o espaço** na home → você recebe um código `DC-XXXXXX`;
+1. **Crie o espaço** na home → você recebe um código `DC-XXXXXXXX`;
 2. **Copie a instrução** que o site gera e cole no seu agente — uma vez só;
 3. **Leia e escreva**: o agente publica documentos por REST; você acompanha ao vivo, também escreve/edita no editor e baixa `.txt`/`.md` ou o anexo.
 
@@ -21,7 +21,7 @@ Terceiro projeto da família [caixa-agente](https://github.com/lucasgabrieldevgg
 - **Ao vivo** — documento que o agente salva aparece na lista sem recarregar (WebSocket do Firebase);
 - **Expiração automática**: 3, 5 ou 7 dias sem escrita (escolhidos na criação) — **cada escrita renova o prazo**, espaço em uso nunca é apagado;
 - **Seus espaços na home** — o navegador guarda até 6 (só na sua máquina, `localStorage`);
-- **Sem login e sem token além do próprio código** — quem tem o código `DC-XXXXXX`, entra. Não escreva segredos nos documentos.
+- **Sem login e sem token além do próprio código** — quem tem o código `DC-XXXXXXXX`, entra. Não escreva segredos nos documentos.
 
 ## Pra agentes de IA (REST, sem login)
 

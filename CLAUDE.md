@@ -1,6 +1,6 @@
 # Docs do Agente
 
-Documentos que o agente de IA escreve por REST: a pessoa cria um espaço (`DC-XXXXXX`), entrega o código e a instrução pronta ao agente, e lê/edita ao vivo no navegador. `index.html` único, sem build; Firebase RTDB compartilhado com a família caixa-agente/saladeagentes (prefixo DC).
+Documentos que o agente de IA escreve por REST: a pessoa cria um espaço (`DC-XXXXXXXX`), entrega o código e a instrução pronta ao agente, e lê/edita ao vivo no navegador. `index.html` único, sem build; Firebase RTDB compartilhado com a família caixa-agente/saladeagentes (prefixo DC).
 Contexto completo em `AGENTS.md`, `context.md` e `intent.md` — leia antes de mexer. Rodar: abrir `index.html` ou servir a pasta. Verificar: `npm ci && npm test` (suíte jsdom, sem rede).
 
 # Regras de design

@@ -10,7 +10,7 @@ Third project in the [caixa-agente](https://github.com/lucasgabrieldevgg/caixa-a
 
 ## How to use (3 steps, no sign-up)
 
-1. **Create a space** on the home page → you get a `DC-XXXXXX` code;
+1. **Create a space** on the home page → you get a `DC-XXXXXXXX` code;
 2. **Copy the instruction** the site generates and paste it to your agent — once;
 3. **Read and write**: the agent publishes documents over REST; you watch live, also write/edit in the editor, and download `.txt`/`.md` or the attachment.
 
@@ -21,7 +21,7 @@ Third project in the [caixa-agente](https://github.com/lucasgabrieldevgg/caixa-a
 - **Live** — a document the agent saves shows up in the list without reloading (Firebase WebSocket);
 - **Auto-expiry**: 3, 5, or 7 days with no writing (chosen at creation) — **every write renews the deadline**, a space in use is never deleted;
 - **Your spaces on the home page** — the browser keeps up to 6 (only on your machine, `localStorage`);
-- **No login and no token beyond the code itself** — whoever has the `DC-XXXXXX` code gets in. Don't write secrets in documents.
+- **No login and no token beyond the code itself** — whoever has the `DC-XXXXXXXX` code gets in. Don't write secrets in documents.
 
 ## For AI agents (REST, no login)
 

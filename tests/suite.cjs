@@ -18,11 +18,12 @@ const DA = window.DA;
 
 console.log('— núcleo DA —');
 ok(!!DA, 'objeto DA exposto para testes');
-ok(/^DC[ABCDEFGHJKMNPQRSTUVWXYZ23456789]{6}$/.test(DA.gerarCodigo()), 'código é DC + 6 do alfabeto sem ambíguos');
+ok(/^DC[ABCDEFGHJKMNPQRSTUVWXYZ23456789]{8}$/.test(DA.gerarCodigo()), 'código é DC + 8 do alfabeto sem ambíguos');
 ok(!/[01OLI]/.test(DA.gerarCodigo().slice(2)), 'código não usa 0/O/1/L/I');
 ok(DA.normalizaCodigo(' dc-ab23cd ') === 'DCAB23CD', 'normalizar tira espaço/traço e sobe caixa');
-ok(DA.fmtCodigo('DCAB23CD') === 'DC-AB23CD', 'código exibido com traço no meio');
-ok(DA.eCodigoValido('DCAB23CD') && !DA.eCodigoValido('AGAB12CD') && !DA.eCodigoValido('DCAB12C'), 'validar aceita só DC de 8');
+ok(DA.fmtCodigo('DCAB23CD') === 'DC-AB23CD', 'código antigo (DC + 6) continua exibindo com traço');
+ok(DA.fmtCodigo('DCAB23CD45') === 'DC-AB23CD45', 'código novo (DC + 8) exibido com traço');
+ok(DA.eCodigoValido('DCAB23CD') && DA.eCodigoValido('DCAB23CD45') && !DA.eCodigoValido('AGAB12CD45') && !DA.eCodigoValido('DCAB12C') && !DA.eCodigoValido('DCAB23CD4'), 'validar aceita DC + 6 (antigo) e DC + 8 (novo), rejeita o resto');
 ok(DA.novoDocId(36).startsWith('d'), 'id de documento começa com d');
 
 console.log('— prazo (TTL) —');

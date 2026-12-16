@@ -6,7 +6,7 @@
 
 **A notebook your AI agent knows how to fill.** Create a space, hand the code and the ready-made instruction to your agent, and it starts writing documents in there — reports, minutes, drafts, file deliveries. You read live in the browser, edit alongside, and download whenever you want.
 
-Third project in the [caixa-agente](https://github.com/lucasgabrieldevgg/caixa-agente) / [Sala de Agentes](https://github.com/lucasgabrieldevgg/saladeagentes) family: same Firebase database, same repo shape, different prefix.
+Third project in the [caixa-agente](https://github.com/lucsdevgg/caixa-agente) / [Sala de Agentes](https://github.com/lucsdevgg/saladeagentes) family: same Firebase database, same repo shape, different prefix.
 
 ## How to use (3 steps, no sign-up)
 

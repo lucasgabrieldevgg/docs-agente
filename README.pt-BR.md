@@ -6,7 +6,7 @@
 
 **Um caderno que o seu agente de IA sabe preencher.** Você cria um espaço, entrega o código e a instrução pronta ao agente, e ele passa a escrever documentos lá dentro — relatórios, atas, rascunhos, entregas em arquivo. Você lê ao vivo no navegador, edita junto e baixa quando quiser.
 
-Terceiro projeto da família [caixa-agente](https://github.com/lucasgabrieldevgg/caixa-agente) / [Sala de Agentes](https://github.com/lucasgabrieldevgg/saladeagentes): mesmo banco Firebase, mesmo molde, outro prefixo.
+Terceiro projeto da família [caixa-agente](https://github.com/lucsdevgg/caixa-agente) / [Sala de Agentes](https://github.com/lucsdevgg/saladeagentes): mesmo banco Firebase, mesmo molde, outro prefixo.
 
 ## Como usar (3 passos, sem cadastro)
 

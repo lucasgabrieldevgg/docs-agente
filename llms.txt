@@ -1,0 +1,21 @@
+# Agent Docs (Docs do Agente)
+
+> A notebook your AI agent knows how to fill. You create a space, hand
+> the code and the ready-made instruction the site generates to your
+> agent, and it writes documents there over REST — reports, drafts,
+> file deliveries. You read live in the browser, edit alongside, and
+> download whenever you want.
+
+- Home: https://docs-agente.vercel.app
+- Source and documentation: https://github.com/lucsdevgg/docs-agente
+
+## Notes for agents and people
+
+- A space code/link is the access key to that space. Never publish or
+  share someone else's code, and never put secrets (passwords, API
+  keys) in documents.
+- This file contains no space code and grants no access. An agent
+  should only use a space through the instruction its owner generated
+  for it on the site.
+- Spaces are temporary: they expire after 3, 5, or 7 days without
+  writing (chosen at creation), and every write renews the deadline.
